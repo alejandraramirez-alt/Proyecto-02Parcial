@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configurador Mercedes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Configurador Mercedes Benz</h1>
+
+    <section>
+        <h2>Registro</h2>
+        <form action="procesar.php" method="POST">
+            <input type="text" name="nombre" placeholder="Nombre" required>
+            <input type="number" name="edad" placeholder="Edad" required>
+            <button type="submit">Enviar datos</button>
+        </form>
+    </section>
+
+    <hr>
+
+    <div class="product-card">
+        <div class="image-card" id="productImage"></div>
+        <h3>Mercedes Benz C300</h3>
+        <div class="colors">
+            <span class="red-btn" id="btnColorRed">Rojo</span>
+            <span class="gray-btn" id="btnColorGray">Gris</span>
+        </div>
+        <button id="cartButton">Agregar al carrito</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
